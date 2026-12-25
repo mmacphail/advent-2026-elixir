@@ -1,0 +1,6 @@
+/_build/
+/deps/
+/.elixir_ls/
+/inputs/
+.env
+erl_crash.dump
